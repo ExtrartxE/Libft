@@ -66,6 +66,3 @@
 • putendl_fd : prend une string et un int correspondant au fd. Ecrit la string sur le fd suivie d'un retour a la ligne
 
 • putnbr_fd : prend un int n et un int correspondant au fd. Ecrit le int n sur le fd
-
-
-Makefile => .I pour chercher dans le repertoire courant les fichiers .h
