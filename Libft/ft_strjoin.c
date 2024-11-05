@@ -50,14 +50,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	result[i + j] = '\0';
 	return (result);
 }
-/*
-#include <stdio.h>
-
-int main()
-{
-	const char s1[] = "Je suis";
-	const char s2[] = " Pauline";
-	printf("%s", ft_strjoin(s1, s2));
-	return (0);	
-}
-*/
