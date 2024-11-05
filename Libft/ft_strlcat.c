@@ -18,6 +18,8 @@ size_t	ft_strlcat(char *dest, const char *src, size_t destsize)
 	size_t	dest_len;
 	size_t	src_len;
 
+	if (!dest || !src)
+		return (NULL);
 	i = 0;
 	dest_len = ft_strlen(dest);
 	src_len = ft_strlen(src);
