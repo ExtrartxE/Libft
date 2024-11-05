@@ -38,13 +38,3 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	result[i] = '\0';
 	return (result);
 }
-/*
-#include <stdio.h>
-
-int main()
-{
-	char str[25] = "Je suis super";
-	printf("%s", ft_substr(str, 8, 5));
-	return (0);
-}
-*/
