@@ -16,6 +16,8 @@ char	*ft_strchr(const char *str, int searchedChar)
 {
 	unsigned int	i;
 
+	if (!str)
+		return (NULL);
 	i = 0;
 	while (str[i])
 	{
@@ -27,11 +29,3 @@ char	*ft_strchr(const char *str, int searchedChar)
 		return ((char *)&str[i]);
 	return (0);
 }
-
-/*
-int main()
-{
-	printf("%s", ft_strchr("Je suis super", 's'));
-	return 0;
-}
-*/
