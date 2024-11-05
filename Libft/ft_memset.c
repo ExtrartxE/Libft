@@ -16,6 +16,8 @@ void	*ft_memset(void *s, int c, size_t n)
 {
 	unsigned char	*str;
 
+	if (!s)
+		return (NULL);
 	str = (unsigned char *)s;
 	while (n > 0)
 	{
@@ -25,14 +27,3 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
-/*
-#include <stdio.h>
-
-int	main(void)
-{
-	char	str[25] = "Je m'appelle Pauline";
-	ft_memset(str, '?', 12);
-	printf("%s\n", str);
-	return (0);
-}
-*/
