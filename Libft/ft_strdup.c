@@ -18,11 +18,13 @@ char	*ft_strdup(const char *src)
 	size_t	size;
 	char	*dest;
 
+	if (!src)
+		return (NULL);
 	i = 0;
 	size = ft_strlen(src);
 	dest = malloc (sizeof(char) * (size + 1));
-	if (!(dest))
-		return (0);
+	if (!dest)
+		return (NULL);
 	while (src[i])
 	{
 		dest[i] = src[i];
