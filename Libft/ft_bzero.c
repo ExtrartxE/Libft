@@ -17,6 +17,8 @@ void	ft_bzero(void *s, size_t n)
 	unsigned char	*d;
 	unsigned int	i;
 
+	if (!s)
+		return (NULL);
 	i = 0;
 	d = (unsigned char *)s;
 	while (n > 0)
